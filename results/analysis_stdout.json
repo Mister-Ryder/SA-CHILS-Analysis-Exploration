@@ -1,0 +1,132 @@
+{
+  "sa_mean": "1146909.05011125",
+  "comparisons": [
+    {
+      "control": "codex",
+      "positions": 40,
+      "sa_mean_seconds": "1146909.05011125",
+      "control_mean_seconds": "1138760.36872255",
+      "sa_minus_control_seconds": "8148.68138870",
+      "relative_gain_percent": "0.715574726036620798259322300",
+      "sa_wins": 40
+    },
+    {
+      "control": "knn",
+      "positions": 40,
+      "sa_mean_seconds": "1146909.05011125",
+      "control_mean_seconds": "1138451.911341275",
+      "sa_minus_control_seconds": "8457.138769975",
+      "relative_gain_percent": "0.742863065688138150314265400",
+      "sa_wins": 40
+    },
+    {
+      "control": "linucb",
+      "positions": 40,
+      "sa_mean_seconds": "1146909.05011125",
+      "control_mean_seconds": "1138417.6763745",
+      "sa_minus_control_seconds": "8491.37373675",
+      "relative_gain_percent": "0.745892646694694508426481000",
+      "sa_wins": 40
+    },
+    {
+      "control": "chils_p4_custom",
+      "positions": 40,
+      "sa_mean_seconds": "1146909.05011125",
+      "control_mean_seconds": "1134942.785685025",
+      "sa_minus_control_seconds": "11966.264426225",
+      "relative_gain_percent": "1.054349574018609390127011600",
+      "sa_wins": 40
+    }
+  ],
+  "crossings": {
+    "min": 586.267796,
+    "median": 616.1598635,
+    "max": 682.516886
+  },
+  "progress": [
+    {
+      "elapsed_seconds": 10,
+      "sa_mean_contact_seconds": "517328.009019525",
+      "c05_mean_contact_seconds": "1131534.997843175",
+      "sa_wins_against_same_time_c05": 0,
+      "sa_exceeds_paired_c05_terminal": 0
+    },
+    {
+      "elapsed_seconds": 60,
+      "sa_mean_contact_seconds": "542190.97940145",
+      "c05_mean_contact_seconds": "1134761.970487775",
+      "sa_wins_against_same_time_c05": 0,
+      "sa_exceeds_paired_c05_terminal": 0
+    },
+    {
+      "elapsed_seconds": 120,
+      "sa_mean_contact_seconds": "583279.487034825",
+      "c05_mean_contact_seconds": "1135977.946423825",
+      "sa_wins_against_same_time_c05": 0,
+      "sa_exceeds_paired_c05_terminal": 0
+    },
+    {
+      "elapsed_seconds": 300,
+      "sa_mean_contact_seconds": "808170.559716425",
+      "c05_mean_contact_seconds": "1137336.895304175",
+      "sa_wins_against_same_time_c05": 0,
+      "sa_exceeds_paired_c05_terminal": 0
+    },
+    {
+      "elapsed_seconds": 360,
+      "sa_mean_contact_seconds": "908944.19580165",
+      "c05_mean_contact_seconds": "1137572.116035575",
+      "sa_wins_against_same_time_c05": 0,
+      "sa_exceeds_paired_c05_terminal": 0
+    },
+    {
+      "elapsed_seconds": 450,
+      "sa_mean_contact_seconds": "1039046.525772925",
+      "c05_mean_contact_seconds": "1137920.5112577",
+      "sa_wins_against_same_time_c05": 0,
+      "sa_exceeds_paired_c05_terminal": 0
+    },
+    {
+      "elapsed_seconds": 600,
+      "sa_mean_contact_seconds": "1136530.745634975",
+      "c05_mean_contact_seconds": "1138374.45032935",
+      "sa_wins_against_same_time_c05": 6,
+      "sa_exceeds_paired_c05_terminal": 6
+    },
+    {
+      "elapsed_seconds": 630,
+      "sa_mean_contact_seconds": "1140755.410426825",
+      "c05_mean_contact_seconds": "1138401.698809775",
+      "sa_wins_against_same_time_c05": 36,
+      "sa_exceeds_paired_c05_terminal": 34
+    },
+    {
+      "elapsed_seconds": 660,
+      "sa_mean_contact_seconds": "1143218.90180685",
+      "c05_mean_contact_seconds": "1138451.18846135",
+      "sa_wins_against_same_time_c05": 40,
+      "sa_exceeds_paired_c05_terminal": 39
+    },
+    {
+      "elapsed_seconds": 720,
+      "sa_mean_contact_seconds": "1145434.6786149",
+      "c05_mean_contact_seconds": "1138556.23088165",
+      "sa_wins_against_same_time_c05": 40,
+      "sa_exceeds_paired_c05_terminal": 40
+    },
+    {
+      "elapsed_seconds": 840,
+      "sa_mean_contact_seconds": "1146734.9043537",
+      "c05_mean_contact_seconds": "1138728.8104206",
+      "sa_wins_against_same_time_c05": 40,
+      "sa_exceeds_paired_c05_terminal": 40
+    },
+    {
+      "elapsed_seconds": 898.5,
+      "sa_mean_contact_seconds": "1146909.05011125",
+      "c05_mean_contact_seconds": "1138760.36872255",
+      "sa_wins_against_same_time_c05": 40,
+      "sa_exceeds_paired_c05_terminal": 40
+    }
+  ]
+}

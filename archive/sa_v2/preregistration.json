@@ -1,0 +1,161 @@
+{
+  "schema": "cipheur_plain_sa_900s_timed_conversion_preregistration_v2",
+  "status": "frozen",
+  "study": "Minimal simulated annealing with original NPZ-to-DIMACS conversion inside each 900-second position",
+  "reference_study": "cipheur_classical_wmis_900s_preregistration_v1",
+  "reference_converter_sha256": "47c05d9cacacc910210ccccc90353e7923e0fe490d43e14aeb7f8b65b3f835ec",
+  "physical_source": "CP-SCALE-AU-L002",
+  "graphs": {
+    "CP-SCALE-AU-L002__g0340": {
+      "npz_name": "g0340.npz",
+      "npz_sha256": "f45451c354383da570944ddf0fc7898e9cd7056ac0ff54e97a2a2c4b69036697",
+      "dimacs_name": "g0340.dimacs",
+      "dimacs_sha256": "c8b742a3cb5d2b2c2fa20e188a036793824945f3cf054e1fcf612f13ab2608e0",
+      "n": 37421,
+      "m": 492851
+    },
+    "CP-SCALE-AU-L002__g0680": {
+      "npz_name": "g0680.npz",
+      "npz_sha256": "00df7ab3f84b2c1c98462e6a24a6844edfbe3af85b434c40e44bf86efcce2a7b",
+      "dimacs_name": "g0680.dimacs",
+      "dimacs_sha256": "995f0804ff410a99dd874f895231582da58d09dcab11f9f9d73696aef3f83ad9",
+      "n": 37421,
+      "m": 630218
+    },
+    "CP-SCALE-AU-L002__g1200": {
+      "npz_name": "g1200.npz",
+      "npz_sha256": "daaf6d54933abd24eb20b16c253177d674328b8555bf6b795088f76ab2e671b0",
+      "dimacs_name": "g1200.dimacs",
+      "dimacs_sha256": "a15324e866e47e95f8c8416d3641a391f84447a9a2c830b3edd9159a7899e8ee",
+      "n": 37421,
+      "m": 865904
+    },
+    "CP-SCALE-AU-L002__g1800": {
+      "npz_name": "g1800.npz",
+      "npz_sha256": "929df9f700cdd73c14aa1aed2a4b8ec88eb4dbaddb0252134dc68e9409a0829b",
+      "dimacs_name": "g1800.dimacs",
+      "dimacs_sha256": "c7e8de6c6fdeb54f21118cfc4e2a9db35d7fd4504796793a135eb76213e4af14",
+      "n": 37421,
+      "m": 1136164
+    },
+    "CP-SCALE-AU-L002__gW1200_gE0340_s0150": {
+      "npz_name": "gW1200_gE0340_s0150.npz",
+      "npz_sha256": "68fd21ef61b7cfaa228bcc78aa122ab7ed1946dc1e9330e3ca3d0fbf6ff06af3",
+      "dimacs_name": "gW1200_gE0340_s0150.dimacs",
+      "dimacs_sha256": "c60b0b6c328db05347dcc78d12178c8ae2632ee4b8c01108b7c47009d3a727c0",
+      "n": 37421,
+      "m": 679112
+    },
+    "CP-SCALE-AU-L002__gW0340_gE1200_s0150": {
+      "npz_name": "gW0340_gE1200_s0150.npz",
+      "npz_sha256": "c19525c20997580aae8cc683586362d193926c2b0a5acb702c039bb37584a967",
+      "dimacs_name": "gW0340_gE1200_s0150.dimacs",
+      "dimacs_sha256": "c0a413b3ea01bfbca43e364a298c87d3eaecdaa35c400e70f9e622ecbeb2a61d",
+      "n": 37421,
+      "m": 679643
+    },
+    "CP-SCALE-AU-L002__gW0680_gE1200_s0150": {
+      "npz_name": "gW0680_gE1200_s0150.npz",
+      "npz_sha256": "76b3ce4a426bc2159d59d0c133f7d5e3b01cafc6f3edf2313428f26881023dd4",
+      "dimacs_name": "gW0680_gE1200_s0150.dimacs",
+      "dimacs_sha256": "c4d9762c3eec266e23b4fe68f5c4e6f47a655cb33364632e971d228a8742d61e",
+      "n": 37421,
+      "m": 748188
+    },
+    "CP-SCALE-AU-L002__gW1200_gE0680_s0150": {
+      "npz_name": "gW1200_gE0680_s0150.npz",
+      "npz_sha256": "97eed4ff2c5b4a84d1d1b8e9645e81fe0d40ff8e9fc4daac45e73da590f4615c",
+      "dimacs_name": "gW1200_gE0680_s0150.dimacs",
+      "dimacs_sha256": "ab5a91fbccf56215712576c935c29f84474ad0f33f4d4c89f78aa06d9f04b2b2",
+      "n": 37421,
+      "m": 747934
+    }
+  },
+  "seeds": [
+    67,
+    71,
+    73,
+    79,
+    83
+  ],
+  "expected_positions": 40,
+  "paired_unit": "one measured independent position for each graph_id and seed",
+  "objective": {
+    "weight_field": "weight_ticks",
+    "ticks_per_contact_second": 1000000,
+    "maximize": true
+  },
+  "algorithm": {
+    "name": "simulated_annealing_plain",
+    "source_sha256": "2b71fb2fbbf87ce28eaa0cdaab5f51aea984d92768c457ade710b0ef129d1a05",
+    "runner_sha256": "e5992f5b072471ae8a762db01ed25d05a00f3dea660999dce57bcfc8efa45d6e",
+    "binary_sha256": "d4d9913d20af916d5c4ecac0cc281ffe778af09863b78363258fc95ade9f890b",
+    "configuration": {
+      "initial_solution": "empty independent set",
+      "proposal": "uniformly select one vertex; if selected remove it; otherwise remove all selected conflicting neighbours and insert it",
+      "acceptance": "accept if exact applied integer objective delta >= 0; otherwise accept with probability exp(delta/T)",
+      "hot_temperature": "2 * median vertex weight_ticks",
+      "cold_temperature": "0.01 * median vertex weight_ticks",
+      "cooling": "one continuous geometric schedule over the measured native search interval",
+      "incumbent": "save the best feasible accepted state; never restart current state from incumbent",
+      "extra_repair": false,
+      "local_search": false,
+      "degree_scoring": false,
+      "weight_heuristic_construction": false,
+      "native_threads": 1
+    }
+  },
+  "budget": {
+    "wall_seconds_per_position": 900,
+    "output_reserve_seconds": 1.5,
+    "native_threads_per_position": 1,
+    "cpu_affinity": "six distinct physical cores, CPU IDs 0–5, launcher taskset from process birth; one CPU ID per position",
+    "address_space_limit_bytes_per_process": 3221225472,
+    "cloud_cgroup_bytes": 77309411328,
+    "max_simultaneous_positions": 6,
+    "clock_scope": "start before original NPZ and frozen-DIMACS hash checks; within each 900-second position convert original NPZ to a fresh DIMACS using the exact frozen converter, hash-compare the fresh file, load it in the native solver, search, extract the certificate and independently audit against NPZ; exclude process creation and final receipt persistence",
+    "output_requirements": [
+      "selected_zero_based",
+      "exact_value_ticks",
+      "real_strict_improvement_trace",
+      "CPU and wall time",
+      "input and executable hashes"
+    ]
+  },
+  "activation_gate": [
+    "verify old EXCLUDED_TIMING_SCOPE record and zero reused results",
+    "verify exact source, binary, runner, launcher and converter hashes on cloud",
+    "run short pilot with timed fresh NPZ-to-DIMACS conversion and independent certificate/trace audit",
+    "verify six physical CPU cores 0–5 and 3GiB per-process RLIMIT_AS before measured launch",
+    "launch all 40 fresh graph/seed positions with no old result reuse"
+  ],
+  "data_lineage": "Eight constraint views of one physical contact source; not independent datasets.",
+  "frozen_at_utc": "2026-10-08T23:53:07.617803+00:00",
+  "parent_excluded_protocol_sha256": "024f1ab33a7d323c57c4a53694316d7042dc4ee5af08e0b0a1e4c4c55d83692a",
+  "resource_replacement": {
+    "reason": "Predecessor six-worker SA excluded because source NPZ-to-DIMACS conversion was outside each 900-second clock",
+    "excluded_root": "/root/autodl-tmp/cipheur_sa_plain_6workers_900_20261009",
+    "new_root": "/root/autodl-tmp/cipheur_sa_plain_6workers_v2_900_20261009",
+    "reused_measured_positions": 0,
+    "registered_workers": 6,
+    "registered_cpu_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "launcher_sha256": "66cdaaaad77e4dd68ab65ece21f91b9949deaa68a68860833f98982fffc3405c",
+  "audit_sha256": "05ffb087f12fa1d9b1a04d74faa1533b2fa7019baaf8c2f8516d503f5fc44cb0",
+  "timed_input_conversion": {
+    "converter_relative_path": "convert_npz_to_metis.py",
+    "converter_sha256": "47c05d9cacacc910210ccccc90353e7923e0fe490d43e14aeb7f8b65b3f835ec",
+    "function": "graph_arrays(source_npz) then write_dimacs(fresh_runtime_path, weights, edge_u, edge_v)",
+    "fresh_per_position": true,
+    "equality_check": "SHA-256 of fresh runtime DIMACS must equal registered exact frozen DIMACS SHA-256",
+    "clock_includes_conversion": true
+  },
+  "parent_exclusion_receipt_sha256": "dfc2a3aeb7b2e3ebabc9e7dc4e98d7865da17cdd0d7050c6d1d13095de62740b"
+}

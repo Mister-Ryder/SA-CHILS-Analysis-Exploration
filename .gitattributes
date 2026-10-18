@@ -1,0 +1,5 @@
+# Preserve archival and generated checksum bytes across Windows/Linux clones.
+* -text
+*.png binary
+*.pdf binary
+

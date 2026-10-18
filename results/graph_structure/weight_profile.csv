@@ -1,0 +1,2 @@
+source_id,source_group,n,ticks_per_second,node_data_sha256,weight_ticks_sha256,weight_seconds_mean,weight_seconds_min,weight_seconds_p01,weight_seconds_p05,weight_seconds_p25,weight_seconds_median,weight_seconds_p75,weight_seconds_p95,weight_seconds_p99,weight_seconds_max
+CP-SCALE-AU-L002,CP-SCALE-L002,37421,1000000,4c5ffe60719d267a286bc9863563ed721b2dd845f5145ea65718d26c9ad8c0e8,175d21da43a64de0740d54f5dd1cf1ef073efccca1389bc7ab19601d12dc17c5,434.5401906045536,8.449582,74.67104219999999,166.88245,360.570652,479.532428,540.471265,558.815861,559.8753264,560.090828

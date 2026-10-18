@@ -1,0 +1,1669 @@
+{
+  "schema": "supplemental_material_import_v1",
+  "materials": [
+    {
+      "destination": "archive/sa_v2/plain_sa.cpp",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/plain_sa.cpp",
+      "sha256": "2b71fb2fbbf87ce28eaa0cdaab5f51aea984d92768c457ade710b0ef129d1a05",
+      "bytes": 9219,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/run_plain_sa.py",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/run_plain_sa.py",
+      "sha256": "e5992f5b072471ae8a762db01ed25d05a00f3dea660999dce57bcfc8efa45d6e",
+      "bytes": 9292,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/run_batch.py",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/run_batch.py",
+      "sha256": "66cdaaaad77e4dd68ab65ece21f91b9949deaa68a68860833f98982fffc3405c",
+      "bytes": 6880,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/audit_plain_sa.py",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/audit_plain_sa.py",
+      "sha256": "05ffb087f12fa1d9b1a04d74faa1533b2fa7019baaf8c2f8516d503f5fc44cb0",
+      "bytes": 8354,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/preregistration.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/preregistration.json",
+      "sha256": "53a9d3c9392d0982da303c9b7dc6e2dc20956155d77a23100dab4c43c1634609",
+      "bytes": 7684,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/independent_audit.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/independent_audit.json",
+      "sha256": "2f074e09daf4823ea7d6c86e51eaee17884ff7433928369ef92d1e28ba154f7d",
+      "bytes": 25025,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/parent_excluded_timing_scope.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/parent_excluded_timing_scope.json",
+      "sha256": "dfc2a3aeb7b2e3ebabc9e7dc4e98d7865da17cdd0d7050c6d1d13095de62740b",
+      "bytes": 730,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/freeze_v2.py",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/freeze_v2.py",
+      "sha256": "be7822abb67cbec5d0961f82ba3efe93316947ad09e517336930cb63f0c79ece",
+      "bytes": 4958,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/preflight_v2_readonly.py",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/preflight_v2_readonly.py",
+      "sha256": "0167b7dcc545548f8543f349b2cff2d1518aae07d0a3589b3c9ab4c445e9b65b",
+      "bytes": 4052,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/audit_pilot_v2.py",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/audit_pilot_v2.py",
+      "sha256": "4fc3f1221a5d76da109207d3ba3e4b3ab405b116030e231f7f221d6fabab7d30",
+      "bytes": 3899,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/start_cloud_v2.sh",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/start_cloud_v2.sh",
+      "sha256": "2ab2e85dda07495923d18fdf739d3ab35221bcb93fd0d565c19a1e7a1d8ddefe",
+      "bytes": 799,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g0340__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g0340__s0067.json",
+      "sha256": "f9f8355de8625aa4a61630a06c847701eff3d6404d1b068f76b4d12c5ed7db1b",
+      "bytes": 36344,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g0340__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g0340__s0071.json",
+      "sha256": "f01aa1cea48d873668bec23f300c95eb0cfddae8474a76a5a0aec4fb72fda20d",
+      "bytes": 36366,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g0340__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g0340__s0073.json",
+      "sha256": "93c1ead6dcb18b8cc5cd17cf6ca0d684892725d863539255968ae48a853b9a3d",
+      "bytes": 36454,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g0340__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g0340__s0079.json",
+      "sha256": "0acde605459f111983a312f93c8c336a2eca6c7ab1ea020760d056840db33eb0",
+      "bytes": 36334,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g0340__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g0340__s0083.json",
+      "sha256": "401e2014d8d7a83bf8a6c5ff8d0db2aea81f7baff86862ee295d13d168b74756",
+      "bytes": 36429,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g0680__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g0680__s0067.json",
+      "sha256": "7ea169d332c65ec6f059d5b8c08ff83b98aa03aa567d238658a9faafaf62cb6c",
+      "bytes": 27921,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g0680__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g0680__s0071.json",
+      "sha256": "893c81ba7ab66f7a4b3b8d734a693a111f740032ac3a37b905096bac3afa949d",
+      "bytes": 27970,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g0680__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g0680__s0073.json",
+      "sha256": "9c48d6386a8af50f5e6e63ac0da8f446c1a67d18731811aeb9f04b0e7af15048",
+      "bytes": 27993,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g0680__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g0680__s0079.json",
+      "sha256": "619ba100f1bc1b7ef45f4b1cdc2a4534069061ad80b49eaa73282d498ba940d0",
+      "bytes": 27982,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g0680__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g0680__s0083.json",
+      "sha256": "7fcd1f4efaf58bafe1ee8a87316cbd543dff8be28ec7bd1574f5859dbb95ba3c",
+      "bytes": 28016,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g1200__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g1200__s0067.json",
+      "sha256": "97b66c352bcc9c8af1458d0e9bd316989e5c31718def8f8d94964a4f4701e189",
+      "bytes": 20758,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g1200__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g1200__s0071.json",
+      "sha256": "880d748448680de387743678893933df0a5a1f273178e62c106d1b27ea20cff6",
+      "bytes": 20727,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g1200__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g1200__s0073.json",
+      "sha256": "85009ee81e8e5aca4278f1896f1b952118f32853e06b433681e54439c3c7ca68",
+      "bytes": 20740,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g1200__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g1200__s0079.json",
+      "sha256": "b37d7c7d120aa533a76e8deacafb0db810fc30afdf9faea7b7af128ea2e5adbf",
+      "bytes": 20737,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g1200__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g1200__s0083.json",
+      "sha256": "a53f2bd329da3b06545c492a1c8ac9f70db9d2b96a68786a239a7b28e6179849",
+      "bytes": 20759,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g1800__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g1800__s0067.json",
+      "sha256": "fee1e601c00cb34e02f1275c9ecb02422ab5061badf6626c1259ad07d8724bbf",
+      "bytes": 16335,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g1800__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g1800__s0071.json",
+      "sha256": "b42530d3f716206a4bee6eaa412c3a81a53912f3abbc2462895e780d1ca3375b",
+      "bytes": 16356,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g1800__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g1800__s0073.json",
+      "sha256": "ce923397220584599828b363b32d4426d1f19e48b2a2041eed7267b806025a4a",
+      "bytes": 16340,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g1800__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g1800__s0079.json",
+      "sha256": "83988152c2ee367d04eb348e413e1de3dfd6ad7524c491b5849fa8c9d97c5313",
+      "bytes": 16366,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__g1800__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__g1800__s0083.json",
+      "sha256": "709d048c492d2d875458d2571bca8fbd13087a6a0226f9901db0010c45d7de01",
+      "bytes": 16323,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0067.json",
+      "sha256": "b6c1d52f54836a21858bc9a97b0ae3b0381ff7f1b8d493e71cde5a9276dbbaf1",
+      "bytes": 28609,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0071.json",
+      "sha256": "f9b383d1cbd0c198a593c97ebaf52d13db73f798973ed3c0bf8885a338c55089",
+      "bytes": 28676,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0073.json",
+      "sha256": "7fa2f3d7b3618b38612d10adc892a7c76c22a2fc69b237c198f8690ddf1bddf3",
+      "bytes": 28631,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0079.json",
+      "sha256": "8a19ff06856c670d2da25b0406e61aca892b2e936948adf7e1b5263f3d9d7c72",
+      "bytes": 28677,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0083.json",
+      "sha256": "2edb21ac3a0109ff5ab7ed86fa51696171c52a6fb6e6e881726e873045d49d97",
+      "bytes": 28611,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0067.json",
+      "sha256": "d8ec9ede7f456e8ce5db85912b5f1662d886f01f2b3e2b76b822582d85202072",
+      "bytes": 24431,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0071.json",
+      "sha256": "9f109f5593258a3cf025329780480003c858a498f5ce9f89721ed4092c1a5ade",
+      "bytes": 24420,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0073.json",
+      "sha256": "7244cf8f05b17df758c1fbf143f1fdf4088400777de1a64d977fe8b233cddc37",
+      "bytes": 24432,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0079.json",
+      "sha256": "d236fe20936d879363eacee84f5fa9227c269493b70f0b061a252c0905361265",
+      "bytes": 24418,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0083.json",
+      "sha256": "9d144a25e6a10a41d71e973539ff7d2954cb8e902f8a772bfee33bbfcc12c04f",
+      "bytes": 24404,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0067.json",
+      "sha256": "7993ab54ace87f543b6267c20d6528ea2a2c84edfe41bbd46f83a66673fc9958",
+      "bytes": 28684,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0071.json",
+      "sha256": "6ad7a490a3f2748a3bf9bfcf851032a4d3efb22c1b0961773ec519b8c530f5c4",
+      "bytes": 28611,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0073.json",
+      "sha256": "288785ace35e1d3e04820b2a48f41166b055b09f50df8e8077c612aafc16aa41",
+      "bytes": 28615,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0079.json",
+      "sha256": "3f14673c91fdb204cbbfe8da18bd688d33def7736064d916052ea754fc284061",
+      "bytes": 28583,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0083.json",
+      "sha256": "29561623e96b30f0c8dd6e754392637fb8c7a388f754b332b9a4ff6922cd34a4",
+      "bytes": 28729,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0067.json",
+      "sha256": "4dd5791f181a18ca404562db480e976c8e11b608d36ac82aa9909387dc253518",
+      "bytes": 24427,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0071.json",
+      "sha256": "a7feac4b7aad7bf16592d68efc4335724c0bf357abe40111416d8a5a9b2c2b2b",
+      "bytes": 24443,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0073.json",
+      "sha256": "29ed3f95c4bbaa5ba199e7b0db3da90ba1a98c2170a83bf430396235b1e64c4a",
+      "bytes": 24423,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0079.json",
+      "sha256": "fd39aa337a0a034ec1334229565eea45a53445ea71e6125986bb03cfa7b0ea38",
+      "bytes": 24482,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/results/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/results/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0083.json",
+      "sha256": "a186e8e90b59ef69165701279345518dc95b9d9240bb724829229b94a7bf7b29",
+      "bytes": 24436,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g0340__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g0340__s0067.json",
+      "sha256": "db0fe3357aa8c0d02e13a55ee72afa285b69efde4f7e97fc026b44e7c4ad03dc",
+      "bytes": 17975,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g0340__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g0340__s0071.json",
+      "sha256": "45a91b5f948973a98e419c8cb2bd2d5c1c0665af6e3b6e0f318363e0e47b9bca",
+      "bytes": 17986,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g0340__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g0340__s0073.json",
+      "sha256": "b70ebf8daca4988b05d8f6da3b638dc2eae1a726aba204ea3149fc19a4babbb7",
+      "bytes": 18030,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g0340__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g0340__s0079.json",
+      "sha256": "d6b55c37c0f4fbfeb60c672c6bbcfc12f57d710730ba1b614d9f788e2a72363d",
+      "bytes": 17955,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g0340__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g0340__s0083.json",
+      "sha256": "fe742806e382acc16f74dde11521577ca7091c23ad2e12b956677e28146c9da7",
+      "bytes": 18020,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g0680__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g0680__s0067.json",
+      "sha256": "544a10390fda9cbb2ef691220198ed66941a4884f89c3d55cde0c5ffe32786db",
+      "bytes": 13486,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g0680__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g0680__s0071.json",
+      "sha256": "b083a4e1475ba23d0977ed4d357814d654d1a91012c19a9d50e96ec3550945e5",
+      "bytes": 13515,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g0680__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g0680__s0073.json",
+      "sha256": "608d593a91b596000807ca0359202b7a201e5d3d34d766ce3a8ab66e74b8c6ee",
+      "bytes": 13524,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g0680__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g0680__s0079.json",
+      "sha256": "bb107a459091c6a5f49ba0c04cc5e810a7e6195580ee1b753b637575dde77130",
+      "bytes": 13523,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g0680__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g0680__s0083.json",
+      "sha256": "a41e96053a5f0dc307982ff0cf884a8ff7c1d9e89138cc9e5089ae80809f1a3f",
+      "bytes": 13537,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g1200__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g1200__s0067.json",
+      "sha256": "5f2feff4e284697919420bbe1f81a0eafb913209cc9efbf95ad792c8d78d8423",
+      "bytes": 9670,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g1200__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g1200__s0071.json",
+      "sha256": "399365942fc03c52f521b42fbeb4123f05aed7e99676923046efac79ae9c12f7",
+      "bytes": 9653,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g1200__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g1200__s0073.json",
+      "sha256": "2fdeaac78d14612e402b6ee5d79ae89a1ac21e36ad9220bbeb762ef7008ae701",
+      "bytes": 9657,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g1200__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g1200__s0079.json",
+      "sha256": "3bd27754c03de40975cb440d28f27b20a14696ae1321002ef36611664af5fd7c",
+      "bytes": 9659,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g1200__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g1200__s0083.json",
+      "sha256": "abf41193cdd8eccc8dec46dfe5631d7769902f97f14e3170b42dbc4cdccca6da",
+      "bytes": 9665,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g1800__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g1800__s0067.json",
+      "sha256": "b73bee3004f1bf84704dc4db5380dfae2e1e6216e06e467bb36d002003392656",
+      "bytes": 7312,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g1800__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g1800__s0071.json",
+      "sha256": "b73610ca28784dfd73c5fd16d7309b8ab23f6ced7841de13e5050dd5a99dd493",
+      "bytes": 7329,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g1800__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g1800__s0073.json",
+      "sha256": "837168dc805a92c30a4314a4862f069d6a1d1cf4e46a6614eeabd0065b0bc53f",
+      "bytes": 7316,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g1800__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g1800__s0079.json",
+      "sha256": "8004a657ad594b5bee0f6e1aa482a1e5b2a39f7e47440fc4f3b0424973d76a71",
+      "bytes": 7324,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__g1800__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__g1800__s0083.json",
+      "sha256": "b4a0e8eec3ca183a73e6484c95681a32d3c20c47079cf5afadcd1b358f570e76",
+      "bytes": 7309,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0067.json",
+      "sha256": "14ce17efa630992b1e70a3ac1200fd1626a92d647e78db60c41a078704accc55",
+      "bytes": 13797,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0071.json",
+      "sha256": "c39e91535940d1106f480d9fbefcb1457750d86ffcbcb2316b91185381024aa7",
+      "bytes": 13834,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0073.json",
+      "sha256": "95eb6f4804fe12a1afe86c45570af1449311e4a29066c63b09ec2467242e4e98",
+      "bytes": 13808,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0079.json",
+      "sha256": "5ae5798b6a46907e8dfbf069ff03318bf2a963e8ad0beac36ee412bb487921a1",
+      "bytes": 13835,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0083.json",
+      "sha256": "c61eb2a09a875736d248070e71c2a854d2b3df8672d5e35681e246d604aeb64e",
+      "bytes": 13794,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0067.json",
+      "sha256": "476475296287ef228a132a1734942d7914958ff8bf5edde7adb4a196d5420a9e",
+      "bytes": 11569,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0071.json",
+      "sha256": "b9e72c35b19b697481335db1e835a2b64bc9c4f0f58184212668b087e3c66213",
+      "bytes": 11567,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0073.json",
+      "sha256": "4999354d4e90b78b5b23ab6a4fbe0639c19f67ff530c2ca7a0b6c07838f85547",
+      "bytes": 11575,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0079.json",
+      "sha256": "bc5874022931d138ffe5a99d9aed75b38b6278644540cc95d2f7fd48006296d9",
+      "bytes": 11565,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0083.json",
+      "sha256": "3477813714948140ceb32c820c641d9044e4ee92747f28293da5ff26f27f8a3d",
+      "bytes": 11557,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0067.json",
+      "sha256": "96420d7dfaf23240442d80087b85605badaa4d8675d207e97d9c041d5e0dd507",
+      "bytes": 13837,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0071.json",
+      "sha256": "0c84cf65de8454ea7aed246134d93ffb2d464c55e09fb820f7f1925e4856d846",
+      "bytes": 13796,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0073.json",
+      "sha256": "c489786618ecbf2cbda87b38f59893c43375fe5aa22a0140c4cafe4f86813463",
+      "bytes": 13808,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0079.json",
+      "sha256": "ccdff7759f1c5522f18b219b84bd3d8e2b45674f52c7229299521140315a2383",
+      "bytes": 13776,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0083.json",
+      "sha256": "00252a081b5d018f21abf1d74b8c0ff4736cd4d7cf8cc0b1de2f6bd64933d2e7",
+      "bytes": 13871,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0067.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0067.json",
+      "sha256": "81e33c0fac7dafc498fd8fc5c187047c9b10e5018ab5c9d053e11ffabc25db9c",
+      "bytes": 11574,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0071.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0071.json",
+      "sha256": "7ec8558f255c710380047720dada85f9ab117ff1b3dd39b37f06dfb289d2cd17",
+      "bytes": 11576,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0073.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0073.json",
+      "sha256": "1f7949b0cced673eef22dad095d8f1ee8f10bafe33a44112805ebad3e21f4dbc",
+      "bytes": 11567,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0079.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0079.json",
+      "sha256": "914d1da1bf6370901ec6b6e352386496b01e29b49f4292a1d78ca075048a25ef",
+      "bytes": 11595,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/native/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0083.json",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/native/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0083.json",
+      "sha256": "1061bf17ab7251ff082da2100f1676275531ab39d788045f2e49e80c944e8265",
+      "bytes": 11569,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g0340__s0067.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g0340__s0067.csv",
+      "sha256": "3cca003ba3ebb295cd5d16a40baae5181090bfd5de4ad24d0a331c898a875267",
+      "bytes": 345448,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g0340__s0071.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g0340__s0071.csv",
+      "sha256": "d8a9fc32b847379e0026c7246177498a66e132ddf0c1364eee8d85d3ee510dd2",
+      "bytes": 339513,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g0340__s0073.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g0340__s0073.csv",
+      "sha256": "c6de81c29804e248e311c4ac1fcac753f281210aa9805967af715a4a381ee2e2",
+      "bytes": 339825,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g0340__s0079.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g0340__s0079.csv",
+      "sha256": "68a50573b49ae0f429fbed511470bdd4de33061f90d8cdc4e9b87e089c70d7c5",
+      "bytes": 340058,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g0340__s0083.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g0340__s0083.csv",
+      "sha256": "6ce92f8613b92eb970ae3929e1af334cace90ab12716286eb562f955a6c36580",
+      "bytes": 341376,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g0680__s0067.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g0680__s0067.csv",
+      "sha256": "6f1596ca7d46d065adbb8162f90e3ff06f49b8e5ab52d731dc2976737875da5b",
+      "bytes": 303783,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g0680__s0071.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g0680__s0071.csv",
+      "sha256": "b71afa8bde0b0f7a603c9d23158f95ab0c1fee917bbaa476d649336e22d595bb",
+      "bytes": 301196,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g0680__s0073.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g0680__s0073.csv",
+      "sha256": "39b385fad4a8467d23974b00fdb4f5c90039097a76f80e6f43638f4fa4626959",
+      "bytes": 297298,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g0680__s0079.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g0680__s0079.csv",
+      "sha256": "6285f7f229a9016b17ff9806a4857051e9924ea08ad2a89b2fdfe6eb979aabbe",
+      "bytes": 298505,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g0680__s0083.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g0680__s0083.csv",
+      "sha256": "862a9669b6080fd1eec449cb0c50f66280be983f6ba9e9e674b61c3fcab9e996",
+      "bytes": 300631,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g1200__s0067.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g1200__s0067.csv",
+      "sha256": "e7cefb741618b0b6d8e18d3d13d36255dcbf53789655a619d737fe6599241c9a",
+      "bytes": 246508,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g1200__s0071.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g1200__s0071.csv",
+      "sha256": "6f537782b49dad0403af62f4c9c694e8e2f238a4469b39d77b0ceb79130efd41",
+      "bytes": 248579,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g1200__s0073.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g1200__s0073.csv",
+      "sha256": "669f1c2916be8b5dfb320c57a7522c46e33fdd5d88281af46221aca0341bd5b2",
+      "bytes": 246273,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g1200__s0079.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g1200__s0079.csv",
+      "sha256": "33119371fd4d3eedeb2a19f217fc09e0718bb1e5e6593ff41ee2173a4e4883be",
+      "bytes": 247004,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g1200__s0083.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g1200__s0083.csv",
+      "sha256": "fbc40c3164f4597ff9e36dda070af4f64bae98c1d4b32a8044e771cd4a46e1b2",
+      "bytes": 247841,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g1800__s0067.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g1800__s0067.csv",
+      "sha256": "0aba20583a526cd7ac6ee951438f13f8899200b461d1650e1737dd68774ff154",
+      "bytes": 212089,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g1800__s0071.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g1800__s0071.csv",
+      "sha256": "e58f2e050088cbc7c9527564b95845177a3bcd5596136cb8a05c41efbc91dc4f",
+      "bytes": 212360,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g1800__s0073.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g1800__s0073.csv",
+      "sha256": "8cd820cd8b4a252ced77a5efcfff529db8fc4251b1d4d6a281e5a4407f2bf67c",
+      "bytes": 211472,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g1800__s0079.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g1800__s0079.csv",
+      "sha256": "48f2d4a8d66843e8095b7c71f37fd58f4e07564fd35899a834253e05ba9691b7",
+      "bytes": 210809,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__g1800__s0083.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__g1800__s0083.csv",
+      "sha256": "f5bce188112a96f69171058b6a29e2fd0d6f3b00bd2d629f9b6ed7b9e64d907f",
+      "bytes": 209106,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0067.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0067.csv",
+      "sha256": "bb55c7d03ac0b5c13dd5a2608033f8f2574d96ddcb38176bee9318431ba6f9ad",
+      "bytes": 299380,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0071.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0071.csv",
+      "sha256": "04d1ce95690cdd0f0cbe8b469737971448eb994402ba2452da4490b6abcee965",
+      "bytes": 305421,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0073.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0073.csv",
+      "sha256": "8e1b0bec150369fb5fdcb9c33e33e8275cac8a334c741fbf36e79c6a6fba89e9",
+      "bytes": 300973,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0079.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0079.csv",
+      "sha256": "22f217493f3c4dc67284d9525b8e7aecd57adc243a5af972f059c9af8f72c3a3",
+      "bytes": 302188,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0083.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0083.csv",
+      "sha256": "94dd2e1044a4096a285dfab29dfd9372820554f57b9dd856dfc20b3b950b3a0a",
+      "bytes": 302128,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0067.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0067.csv",
+      "sha256": "4fc992f482563c576d64987141b8ece914953f95b66784743e913d9fbd6811de",
+      "bytes": 277177,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0071.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0071.csv",
+      "sha256": "7e68969da42f4ed0f50b2faf8f487179896d89c903c040eab37d0ebaecc5768e",
+      "bytes": 275478,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0073.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0073.csv",
+      "sha256": "f414ed57105aa8fc7322b9cda2103bb962aaff0106c018aad1aaeb3acebcb289",
+      "bytes": 273936,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0079.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0079.csv",
+      "sha256": "7f612ef541284625028d5ad5adfdb4a0c01e9a1b47df92ae26037b3291a2c0ae",
+      "bytes": 275496,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0083.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0083.csv",
+      "sha256": "80eeac2b7ad836026fd80a13cc2c1416805a8160a97739d7feb1ff2a2f1fb321",
+      "bytes": 270641,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0067.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0067.csv",
+      "sha256": "456488fe5837dcb2d217c15f4c64dc64729e047991fbe32148f920a9657a1339",
+      "bytes": 305672,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0071.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0071.csv",
+      "sha256": "c5eac4f68f97c63619e00f24b0be778ca41eb6f6aa8164f514eb41391e3abfef",
+      "bytes": 300648,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0073.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0073.csv",
+      "sha256": "d0ab32b4898c9e226bb2ad2da74f5977d75bad259d77d5fcab6d50e1aa223a7d",
+      "bytes": 297134,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0079.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0079.csv",
+      "sha256": "109add13ecf0a8bc68895825d2ba673d154fe6507a085823cb3378914dc77994",
+      "bytes": 300197,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0083.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0083.csv",
+      "sha256": "8f7a31d89d70f38a72b22f0a6547aa0c38c7f711bd3031df5aaecb3bbdd5fa69",
+      "bytes": 306659,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0067.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0067.csv",
+      "sha256": "2382b08bc3e7ed7c5be11e41e13559a6d4708c71ffb41073e5ee5761acb02535",
+      "bytes": 276541,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0071.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0071.csv",
+      "sha256": "e939f7b48558d1b8715af6ae6d2d3bbf8014e3aed617dec5fa55754d89456fdd",
+      "bytes": 269313,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0073.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0073.csv",
+      "sha256": "5b4f79ef442bae7592e4762354eed5c98bf7d20ba9d1f2a53d17e3d3117e3a3f",
+      "bytes": 274716,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0079.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0079.csv",
+      "sha256": "d4a0a8cd4026b00a16cc3d07fd78b6e9b67e5b1f091a4ddc7aeb384df190fa8b",
+      "bytes": 277445,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/sa_v2/traces/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0083.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/classical_wmis_sa_plain_900s_6workers_v2_20261009/traces/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0083.csv",
+      "sha256": "13225bfffc3e009df1cfabc2d4324f50193389cfa422c528c44af2c9660d8215",
+      "bytes": 270639,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/legacy_resource_audit/README.md",
+      "original_relative_path": "SA-results-on-hold-20261009/sa_legacy_resource_audit_20261009/README.md",
+      "sha256": "d7a4f7f4c03be4925af3d98cd2c249f6ded6c2af4d8bcc7abdc6288f057af8a4",
+      "bytes": 10221,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/legacy_resource_audit/audit.json",
+      "original_relative_path": "SA-results-on-hold-20261009/sa_legacy_resource_audit_20261009/audit.json",
+      "sha256": "3c8d647e0c4568de2e115c4d0f934f1b1eebf2556665037af811b9b49a8202e7",
+      "bytes": 22406,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/legacy_resource_audit/arm_comparison.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/sa_legacy_resource_audit_20261009/arm_comparison.csv",
+      "sha256": "2dc847226c18979dd64969dd38192496b5fed18c40984143fa3f09b65b55dba4",
+      "bytes": 2049,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/legacy_resource_audit/sa_40_positions.csv",
+      "original_relative_path": "SA-results-on-hold-20261009/sa_legacy_resource_audit_20261009/sa_40_positions.csv",
+      "sha256": "05d83a0117b711395ac93aba52ef1ecabebd5472dfbc428b47af1439a58ae221",
+      "bytes": 30960,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/legacy_resource_audit/build_audit.py",
+      "original_relative_path": "SA-results-on-hold-20261009/sa_legacy_resource_audit_20261009/build_audit.py",
+      "sha256": "f6a024b424b135196f474b712706647e9f9e0c812bafc78c9645bf398f9a6537",
+      "bytes": 18183,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/ON_HOLD_ORIGINAL.md",
+      "original_relative_path": "SA-results-on-hold-20261009/README.md",
+      "sha256": "9810f33821c62d86358527bb47e02cecec9cc069538ac32a693ca75774d7bcc3",
+      "bytes": 2199,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g0340__s0067.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g0340__llm__seed67.json",
+      "source_sha256": "cdc85145b242ada046f7fb1ba5e1f367d5245cfef2c02eeae6cae7046d15594c",
+      "sha256": "c33a13beb001ddd30c5428c3e80c016dad1ecb693ce79d46a2bc15c6d74c1ddb",
+      "bytes": 49196,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g0340__s0071.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g0340__llm__seed71.json",
+      "source_sha256": "95c81006f31af2104a1a3236081976274c93fc851f9cad6e85857a18b8e8ea95",
+      "sha256": "a98b7ab3d9fe84b2eb86c5d03267f1622ca3401f7c82f2c9b9d267adcde04677",
+      "bytes": 41340,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g0340__s0073.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g0340__llm__seed73.json",
+      "source_sha256": "3599e3e54472c9feed1651c2efd1b316f48cf28a94b8d2766b3d268a5fd0b87d",
+      "sha256": "943175fd907ff6fafcbd8aca8950623af319d32e061b4004664d4d657ddb6e24",
+      "bytes": 43279,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g0340__s0079.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g0340__llm__seed79.json",
+      "source_sha256": "942023a5c29c7a89bd7b0ff75a643ff1455b650238abf10cfe31bef01882a4c3",
+      "sha256": "7432b8e49f83e1cf84ca69f2ed0f123b9835d4347d65b2aee75e7bfca0fe8b40",
+      "bytes": 41725,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g0340__s0083.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g0340__llm__seed83.json",
+      "source_sha256": "53c6be52bada85f8a8aae532067987de4f76fa88c828354b12fa78cfc7b8b52b",
+      "sha256": "4bd673a938819f905618ad3c515c08b07f10a7d881626afb243fe3d3bf69adba",
+      "bytes": 39147,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g0680__s0067.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g0680__llm__seed67.json",
+      "source_sha256": "a0424227f109fdc9d9a1d8ea2f943701c82f50662db13b9a9303260e884b4c4d",
+      "sha256": "cd74f334a0534457ecee50a0ba8729caafa4b17a8b6f3053861a8711c43a5f04",
+      "bytes": 40782,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g0680__s0071.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g0680__llm__seed71.json",
+      "source_sha256": "b752f24be775144cf79130b7da1a1339ad37fbc70885849f694dc0c2c818cc27",
+      "sha256": "b44d637a1cc665c8c105aa8580eae3a4dcbd07890750128206c63847372654d7",
+      "bytes": 37644,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g0680__s0073.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g0680__llm__seed73.json",
+      "source_sha256": "1877ef3697056540c601bfb833099faf2b384b667ab636c3028be58e2aa5a877",
+      "sha256": "d867028075625231d100bb302e7555243eaa75cd8c0363f47a1bbec981cc53c4",
+      "bytes": 37155,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g0680__s0079.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g0680__llm__seed79.json",
+      "source_sha256": "cfb01af8b4dafe06603b79219810361f8c958bb7b173302c6bbbf8c2bb9772e5",
+      "sha256": "88579ed302b19be8a019f687d9456792db48daf9878c2d5d20d22421464d09ee",
+      "bytes": 39250,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g0680__s0083.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g0680__llm__seed83.json",
+      "source_sha256": "782eb6adcd0f1d6387cfc0f30bb9960b4b5c192e562fcee113444a96f0d0d323",
+      "sha256": "11861b85294cdbfbfc9b2016168a44bd002a3516612038fd45c76672435337b1",
+      "bytes": 35048,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g1200__s0067.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g1200__llm__seed67.json",
+      "source_sha256": "be5b6c91908456af66b5fe772aa8d2cd7897c0b8d8558801f2ff8f7b060585d5",
+      "sha256": "04fe36f8c434a0e1d34042fd763472bd7b849b972140bfa19776a2f1fe28a13c",
+      "bytes": 37497,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g1200__s0071.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g1200__llm__seed71.json",
+      "source_sha256": "7e4951c5fc627ea9e938a671e98b682752f41b4eceb277b65303176a12186a6b",
+      "sha256": "f5233ff60ca5c36ca91107a026e09bb1a1dd9b7bb9014b20a413793b3022d0b6",
+      "bytes": 35592,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g1200__s0073.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g1200__llm__seed73.json",
+      "source_sha256": "0b2e7612701ff093e38553caf1abd986e3fa6afc7a468f7c21f97421e89487d8",
+      "sha256": "28876b524d878727a62c4ee67bc25c6fdbc53d350187afa698173764bb6160fc",
+      "bytes": 37971,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g1200__s0079.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g1200__llm__seed79.json",
+      "source_sha256": "d7f559242171ca5b4c5a2641ba9b8895b2d3415da39db137785bfd2719b56694",
+      "sha256": "9fee3cc36967d92d6e9ac8dc0285f1908279afef79a56e98951e8ed34d634462",
+      "bytes": 35299,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g1200__s0083.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g1200__llm__seed83.json",
+      "source_sha256": "9c37bb1e86a06817b5b394f525541d208075200d05cda728cb57aca465383a8a",
+      "sha256": "b7d9a2869be8e40ce343c524d99d3796a582fc0b08c2bcce2978bfa4ab7b41c6",
+      "bytes": 39902,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g1800__s0067.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g1800__llm__seed67.json",
+      "source_sha256": "04cfb4eb60b884a1ad8b27d2520bcc321aa8b3deb9c2c3b9e461224087912170",
+      "sha256": "180e5fddb16469c0f58007622c9dc458338aeb0ba2c773ce87e5e319f0443b8b",
+      "bytes": 26648,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g1800__s0071.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g1800__llm__seed71.json",
+      "source_sha256": "9d3bfd6233649d659909cd7b51e551cfceead5192af7eeaa0d349a7c3125960c",
+      "sha256": "91103db7a69a69aa73099d1171b0184b5a6b1b8a61eb7a401afa03130d1fa5e3",
+      "bytes": 23191,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g1800__s0073.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g1800__llm__seed73.json",
+      "source_sha256": "627dcf8ef1c9d73bfd4ccffb026d8fd37e93e0a02ce86e80b6417c57f57b9571",
+      "sha256": "4f0b7f967585b28167f1d4b9c58990272a3f02d578a2481ea26bc53a3b45cc47",
+      "bytes": 26172,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g1800__s0079.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g1800__llm__seed79.json",
+      "source_sha256": "7546aabac338eed2633206757f9d5cabd7bb6c9c39ce786e91e356075dff0f44",
+      "sha256": "ddeb268aa533b49ba644cae25f8eba138bbe05001c4a37a72b4f9222d749452f",
+      "bytes": 23646,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__g1800__s0083.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__g1800__llm__seed83.json",
+      "source_sha256": "8b5848afc37b54d1e5a542d55f88683b28fd8ec340c305bbb5783dacd1ee9ea2",
+      "sha256": "7bd40ae9c337974c5160afdf330bac12bec0e4592a36a4b28d55e9de74e9b18b",
+      "bytes": 23328,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0067.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW0340_gE1200_s0150__llm__seed67.json",
+      "source_sha256": "b8824dbff1e59765bf7215f6d7f20ba0a28f9de0e53a6bd9b56375b86f953f5d",
+      "sha256": "34f3038983870393ed890fdee034bdc228ef8f797a436cc9fef6633c57e734a7",
+      "bytes": 40633,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0071.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW0340_gE1200_s0150__llm__seed71.json",
+      "source_sha256": "dca8ea30608dfbe90f5d2769ffb8a84cd3277e657fabd9b05c6520ee8aa36dc3",
+      "sha256": "e85e56dcbd2adf1d37001262038bcd11b21651076e47f38c18bcde8f2e66bad0",
+      "bytes": 39890,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0073.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW0340_gE1200_s0150__llm__seed73.json",
+      "source_sha256": "27da083f1289f6d575115c5ff431a525401dc4f7e43476bc1f0df9f617d5f268",
+      "sha256": "81ca3bd1e1d11aaeca4375fcb5177d63c1e1fd3d53a0fd31daa515a84d56c830",
+      "bytes": 43866,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0079.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW0340_gE1200_s0150__llm__seed79.json",
+      "source_sha256": "80e95f6be1267d0651c6b6f4937189b1e268c9aba12bd4b133ffb24373df860b",
+      "sha256": "17eee37d5b8768b34d7e26f869dfc32e6dff7255ac6946a73282a36e29843bb8",
+      "bytes": 48112,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW0340_gE1200_s0150__s0083.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW0340_gE1200_s0150__llm__seed83.json",
+      "source_sha256": "769cdd2cf9a9de043ddee18d07b28a1adc9e302378f182ae386a9356ce4522f8",
+      "sha256": "1af46acb90e9006548bcec85aab1ce930e15181f03e30de1d30ff57c5cff0a9f",
+      "bytes": 44844,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0067.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW0680_gE1200_s0150__llm__seed67.json",
+      "source_sha256": "3070f3d5cde11226f766c61ec18b6c6c43fe8c0013a38a4bc414e2ee2a0765ee",
+      "sha256": "ea5a61f9da91f8ba99c00db6eb11d334cbb1ec20d5f429cae0ece8d815c9cddb",
+      "bytes": 38932,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0071.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW0680_gE1200_s0150__llm__seed71.json",
+      "source_sha256": "ae4bb80eb8181c9de91995eda56cb722b05332845025ef8623df6125925919d0",
+      "sha256": "a2c5d15577f87fc2b59783bcdd04b4e5608a5c66cc0b88318932601b97cf3e55",
+      "bytes": 38772,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0073.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW0680_gE1200_s0150__llm__seed73.json",
+      "source_sha256": "ad2f48a1847098eebf3da50a2b9ce2dad9aaeb66868735afef33f82f9654957c",
+      "sha256": "0943798d4427e0587a2eadbf50b570511b991b87c9ab784aa0443724050eda86",
+      "bytes": 40086,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0079.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW0680_gE1200_s0150__llm__seed79.json",
+      "source_sha256": "d4fad26b1dc01f49be0e79547ef9fe6fe0de8562812cd5dd872b4a398cb129ad",
+      "sha256": "56b5ce87f75d35fb4cc64e292cba7e01f4be601956bedc6c2442830e17361a8a",
+      "bytes": 41854,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW0680_gE1200_s0150__s0083.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW0680_gE1200_s0150__llm__seed83.json",
+      "source_sha256": "0f5d2a539865c79e82f19fa47d7e9146b1ede0ad0b6efcfc962fb06cff4d5c6c",
+      "sha256": "abebf38e79c138e7a2ebe65fc97d7a0c59178b20486e353f34072ce6da020b64",
+      "bytes": 38164,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0067.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW1200_gE0340_s0150__llm__seed67.json",
+      "source_sha256": "799aaf5912a42dd95d08837fea8e9ddfc06779a8b83f7633899e2288e6e2b1f6",
+      "sha256": "a1c0b40f67b804ae81f76212efaa51e976f259ad96e3330de30f9c133f67a45e",
+      "bytes": 42607,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0071.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW1200_gE0340_s0150__llm__seed71.json",
+      "source_sha256": "8b7c3d63214b388770caf56b1b4f52740e60ddd940045909faa1c69606d617de",
+      "sha256": "46f05a8df42d2d55f351d2beee317f3d61c55bc02be2b08415d46db696bcf7ed",
+      "bytes": 50943,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0073.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW1200_gE0340_s0150__llm__seed73.json",
+      "source_sha256": "ef5d521691726bde0a204840c8055048c13a24f5e2f07ad405d3476f36117d1c",
+      "sha256": "928e102460607e36da03ddc57361ceb79915eacca72b273bad75e9ed7318e10c",
+      "bytes": 47552,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0079.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW1200_gE0340_s0150__llm__seed79.json",
+      "source_sha256": "e65e9265720da8da8702d89711ff5c25d15ef7ae6edc28a5c08e6fbc6990d3db",
+      "sha256": "d6f894bc2e8a357f5365898bfa12f1e49538d630501069b257d958e4a2d8ebe8",
+      "bytes": 45215,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW1200_gE0340_s0150__s0083.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW1200_gE0340_s0150__llm__seed83.json",
+      "source_sha256": "a921e2c4ead90c04eaa40057ef284e5b6f3243f985b367511747273a7c127fa8",
+      "sha256": "8bd3165aba21da2748a2f17e815df75cbf7e3b91538b7b68970e1148b47cca4b",
+      "bytes": 46209,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0067.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW1200_gE0680_s0150__llm__seed67.json",
+      "source_sha256": "178e93819ecc8151d4238110384f2370e1fcf397f5ab314aede1676669203a72",
+      "sha256": "c2cf68bd46fb7ce244864dffecf7392599fc07e9b819b2bb5be0452052027673",
+      "bytes": 37023,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0071.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW1200_gE0680_s0150__llm__seed71.json",
+      "source_sha256": "c1d3a447654c33bfcd4ba2e021b45aa6dc27adf907a4b766ca68f80f37db7e47",
+      "sha256": "46f6547f05c5e4e029521df4be58634181eb1a7d0c041810952604c25ba08089",
+      "bytes": 34445,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0073.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW1200_gE0680_s0150__llm__seed73.json",
+      "source_sha256": "64aaf5ab6d738b66c02c58ee39f618869124f797a233fb5b0f598ad0f179415e",
+      "sha256": "d277c6da10dccbdbfa950498c7665816246575b801f29cad00f3b282abe6f2d8",
+      "bytes": 37679,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0079.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW1200_gE0680_s0150__llm__seed79.json",
+      "source_sha256": "1fbedc12ec6554c8c87bfc30d3e0b18c7d131d9ae3f27e1427daab00c007d374",
+      "sha256": "c6e3444e5a40cd1ab56c269af839c018b0d9382a64c8042f828e61d828c1f945",
+      "bytes": 37133,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/c05_incumbents/CP-SCALE-AU-L002__gW1200_gE0680_s0150__s0083.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/results/codex/CP-SCALE-AU-L002__gW1200_gE0680_s0150__llm__seed83.json",
+      "source_sha256": "b789dbfaede16181fc46e0ec249c3872b4b54df12428db6ada9f81cb6fcbe889",
+      "sha256": "5a5d2d141e41376787b8fe4f8779aa805ecf4cd5ba64d9e4848c31d568d007af",
+      "bytes": 36493,
+      "transform": "whitelisted_fields_only",
+      "fields": [
+        "graph_id",
+        "seed",
+        "input_sha256",
+        "value_ticks",
+        "incumbent_trace",
+        "source_receipt_sha256",
+        "projection_schema"
+      ]
+    },
+    {
+      "destination": "archive/build_receipts/chils_build_receipt.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/c05_900s_codex_20261009/local_mirror_900s/chils_p4/evidence/build_receipt.json",
+      "sha256": "21b4ea461930c2b942bc9ce35e8c8550280a97da4ba1e1941b3f30216f8e1f4f",
+      "bytes": 4191,
+      "transform": "byte_identical_copy"
+    },
+    {
+      "destination": "archive/build_receipts/c05_native_build_receipt.json",
+      "original_relative_path": "研究二-正式方法探索版本/v0.6.0/experiments/au_l002_v060_20261007/candidates/c06/source/build/libcex5.so.receipt.json",
+      "sha256": "168417627df9249fb4fd93a043b5c6eb2823ffe6967b4fcfdbeeb3345fb73e83",
+      "bytes": 2368,
+      "transform": "byte_identical_copy"
+    }
+  ],
+  "excluded_existing_code": [
+    "C05",
+    "CHILS",
+    "legacy classical_mwis.cpp",
+    "convert_npz_to_metis.py"
+  ],
+  "excluded_generated_data": [
+    "40 runtime DIMACS files",
+    "compiled SA binary",
+    "NPZ files already in the pinned controls repository"
+  ]
+}

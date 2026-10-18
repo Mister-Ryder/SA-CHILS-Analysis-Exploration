@@ -1,0 +1,31 @@
+{
+  "schema": "sa_exploration_dependencies_v1",
+  "controls": {
+    "url": "https://github.com/Mister-Ryder/AAMAS-CIPHEUR-C05.git",
+    "branch_hint": "non-llm-controls",
+    "commit": "2ac87a0aa93904e0c8e9dc8e2193ec16718be7fb",
+    "positions": ["experiments/900s-20261009/results/positions.csv", "experiments/900s-20261009/controls/results/positions.csv"],
+    "graphs": "data/CP-SCALE-AU-L002",
+    "converter": "experiments/900s-20261009/classical_baselines/methods/convert_npz_to_metis.py",
+    "converter_sha256": "47c05d9cacacc910210ccccc90353e7923e0fe490d43e14aeb7f8b65b3f835ec"
+  },
+  "c05_main": {
+    "url": "https://github.com/Mister-Ryder/AAMAS-CIPHEUR-C05.git",
+    "commit": "d03e1634832335899a1b91e679cd820b844a720f"
+  },
+  "legacy_hybrid_sa": {
+    "url": "https://github.com/Mister-Ryder/AAMAS-CIPHEUR-C05.git",
+    "commit": "0591175e85de7af90b22f564ced3a2da2fc4428e",
+    "source": "experiments/900s-20261009/classical_wmis/implementations/classical_mwis.cpp"
+  },
+  "c05_ablation": {
+    "url": "https://github.com/Mister-Ryder/AAMAS-CIPHEUR-C05.git",
+    "commit": "324d6779b2c29c78f0433a41c2f08e34e691747f",
+    "evidence": "releases/cipheur-ablation-v1-20261009/evidence"
+  },
+  "related_repositories": [
+    {"url": "https://github.com/Mister-Ryder/AAMAS-CHILS-Paper2-CIPHEUR", "commit": "a8c9a7a9a10fad13145f6f998ad45604f9cd8fef", "role": "Independent CHILS reproduction; not the primary SA comparison frame"},
+    {"url": "https://github.com/Mister-Ryder/AAMAS-JointRecovery-BARR", "commit": "f5994278886117c8ad911319698801a0ed9037b5", "role": "Related study; not required to reproduce these results"}
+  ]
+}
+

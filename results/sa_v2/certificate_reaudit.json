@@ -1,0 +1,254 @@
+{
+  "status": "passed",
+  "valid_positions": 40,
+  "mean_contact_seconds_exact": "1146909.05011125",
+  "solver_runs_launched": 0,
+  "upstream_commit": "2ac87a0aa93904e0c8e9dc8e2193ec16718be7fb",
+  "scope": "Source and converter identity, original NPZ hash, final independent-set feasibility, exact integer objective, native witness and incumbent trace consistency",
+  "limitations": [
+    "Does not rerun solver or validate intermediate-state feasibility: trace rows contain values only",
+    "Original executable and per-position DIMACS are omitted; their historical hashes and recorded resources are not fresh runtime measurements"
+  ],
+  "positions": [
+    {
+      "graph_id": "CP-SCALE-AU-L002__g0340",
+      "seed": 67,
+      "value_ticks": 1630101245573,
+      "trace_points": 10317
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g0340",
+      "seed": 71,
+      "value_ticks": 1632008503406,
+      "trace_points": 10150
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g0340",
+      "seed": 73,
+      "value_ticks": 1632336964199,
+      "trace_points": 10160
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g0340",
+      "seed": 79,
+      "value_ticks": 1630852196262,
+      "trace_points": 10165
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g0340",
+      "seed": 83,
+      "value_ticks": 1630734213656,
+      "trace_points": 10209
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g0680",
+      "seed": 67,
+      "value_ticks": 1257390208632,
+      "trace_points": 9081
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g0680",
+      "seed": 71,
+      "value_ticks": 1257688808121,
+      "trace_points": 8995
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g0680",
+      "seed": 73,
+      "value_ticks": 1256014561111,
+      "trace_points": 8889
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g0680",
+      "seed": 79,
+      "value_ticks": 1256046122776,
+      "trace_points": 8915
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g0680",
+      "seed": 83,
+      "value_ticks": 1255564116911,
+      "trace_points": 8980
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g1200",
+      "seed": 67,
+      "value_ticks": 899759671182,
+      "trace_points": 7460
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g1200",
+      "seed": 71,
+      "value_ticks": 899147799687,
+      "trace_points": 7510
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g1200",
+      "seed": 73,
+      "value_ticks": 899761462122,
+      "trace_points": 7452
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g1200",
+      "seed": 79,
+      "value_ticks": 900421627790,
+      "trace_points": 7462
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g1200",
+      "seed": 83,
+      "value_ticks": 900388422139,
+      "trace_points": 7483
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g1800",
+      "seed": 67,
+      "value_ticks": 692016245213,
+      "trace_points": 6400
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g1800",
+      "seed": 71,
+      "value_ticks": 692475603010,
+      "trace_points": 6405
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g1800",
+      "seed": 73,
+      "value_ticks": 692242687757,
+      "trace_points": 6377
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g1800",
+      "seed": 79,
+      "value_ticks": 693047942681,
+      "trace_points": 6363
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__g1800",
+      "seed": 83,
+      "value_ticks": 691490700296,
+      "trace_points": 6306
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW0340_gE1200_s0150",
+      "seed": 67,
+      "value_ticks": 1270661740396,
+      "trace_points": 8964
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW0340_gE1200_s0150",
+      "seed": 71,
+      "value_ticks": 1270510811699,
+      "trace_points": 9122
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW0340_gE1200_s0150",
+      "seed": 73,
+      "value_ticks": 1271449797736,
+      "trace_points": 8991
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW0340_gE1200_s0150",
+      "seed": 79,
+      "value_ticks": 1271002026009,
+      "trace_points": 9025
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW0340_gE1200_s0150",
+      "seed": 83,
+      "value_ticks": 1270122373370,
+      "trace_points": 9023
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW0680_gE1200_s0150",
+      "seed": 67,
+      "value_ticks": 1076560440976,
+      "trace_points": 8314
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW0680_gE1200_s0150",
+      "seed": 71,
+      "value_ticks": 1076398621437,
+      "trace_points": 8269
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW0680_gE1200_s0150",
+      "seed": 73,
+      "value_ticks": 1076852851912,
+      "trace_points": 8223
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW0680_gE1200_s0150",
+      "seed": 79,
+      "value_ticks": 1076778500003,
+      "trace_points": 8263
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW0680_gE1200_s0150",
+      "seed": 83,
+      "value_ticks": 1076120674236,
+      "trace_points": 8133
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW1200_gE0340_s0150",
+      "seed": 67,
+      "value_ticks": 1271899962536,
+      "trace_points": 9129
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW1200_gE0340_s0150",
+      "seed": 71,
+      "value_ticks": 1271894131792,
+      "trace_points": 8993
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW1200_gE0340_s0150",
+      "seed": 73,
+      "value_ticks": 1270040188657,
+      "trace_points": 8888
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW1200_gE0340_s0150",
+      "seed": 79,
+      "value_ticks": 1271075500092,
+      "trace_points": 8972
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW1200_gE0340_s0150",
+      "seed": 83,
+      "value_ticks": 1271653287995,
+      "trace_points": 9146
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW1200_gE0680_s0150",
+      "seed": 67,
+      "value_ticks": 1075978974701,
+      "trace_points": 8301
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW1200_gE0680_s0150",
+      "seed": 71,
+      "value_ticks": 1076592626304,
+      "trace_points": 8092
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW1200_gE0680_s0150",
+      "seed": 73,
+      "value_ticks": 1076643305920,
+      "trace_points": 8246
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW1200_gE0680_s0150",
+      "seed": 79,
+      "value_ticks": 1077815032729,
+      "trace_points": 8326
+    },
+    {
+      "graph_id": "CP-SCALE-AU-L002__gW1200_gE0680_s0150",
+      "seed": 83,
+      "value_ticks": 1076822053426,
+      "trace_points": 8127
+    }
+  ]
+}

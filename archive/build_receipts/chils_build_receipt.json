@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "compiled_original_kernel_only": true,
+  "upstream_commit": "515952724cd3dcc6c4365a340ecf0f1da782119a",
+  "pinned_sources": [
+    {
+      "path": "third_party/CHILS/src/chils_internal.c",
+      "git_blob_sha1": "10194882d05b3e5139e2139ee9b9a6a41c6465ef",
+      "sha256": "3957fe991dfbd0913b74f6608ead3b217cdf7bf61eb329af95a669eb176a9937"
+    },
+    {
+      "path": "third_party/CHILS/src/graph.c",
+      "git_blob_sha1": "76f939f6c5a426b4c7b85e01207df7faac191098",
+      "sha256": "4b684cf91ece5690ede3fe1fa80237e8081aef3204001e99f0db10ad11e9db26"
+    },
+    {
+      "path": "third_party/CHILS/src/local_search.c",
+      "git_blob_sha1": "b144cb94e255e507e3f0dafc79620389045e0fa1",
+      "sha256": "72b9ce55083d5c4f4e5b91ba02a95cad01776b3b047c280eb96e4bca4cc3ac6e"
+    },
+    {
+      "path": "third_party/CHILS/LICENSE",
+      "git_blob_sha1": "e389207b764988dc409dfbe71262ee5ead259ba7",
+      "sha256": "9a3ab6868798da45b3f43fb7b56795dbd21d442f10d9d74295f1ab0a30b97997"
+    }
+  ],
+  "compiler": "gcc (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0",
+  "command": [
+    "gcc",
+    "-std=gnu17",
+    "-O3",
+    "-fopenmp",
+    "-fPIC",
+    "-DNDEBUG",
+    "-shared",
+    "-I",
+    "/root/autodl-tmp/cipheur_v060_au_l002_20261007/external_chils_p4/source/third_party/CHILS/include",
+    "-I",
+    "/root/autodl-tmp/cipheur_v060_au_l002_20261007/external_chils_p4/source/native",
+    "/root/autodl-tmp/cipheur_v060_au_l002_20261007/external_chils_p4/source/native/bridge.c",
+    "/root/autodl-tmp/cipheur_v060_au_l002_20261007/external_chils_p4/source/third_party/CHILS/src/graph.c",
+    "/root/autodl-tmp/cipheur_v060_au_l002_20261007/external_chils_p4/source/third_party/CHILS/src/local_search.c",
+    "/root/autodl-tmp/cipheur_v060_au_l002_20261007/external_chils_p4/source/third_party/CHILS/src/chils_internal.c",
+    "-o",
+    "/root/autodl-tmp/cipheur_v060_au_l002_20261007/external_chils_p4/source/build/libchils_original.so"
+  ],
+  "source_files": {
+    "cipheur_chils/__init__.py": "8884a9c216da84c514637d2a61ed69f36756a3083c7f695b883bfabbcadc66b1",
+    "cipheur_chils/__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+    "cipheur_chils/actions.py": "2543feb663b0489ae811e10009cfac2cb47dc8f968a72f3fea77581893c52863",
+    "cipheur_chils/authoring.py": "e102f24bd5a81b25f5efce454472776c3cf2b1aeb6cab4b717fd579ba702fa7c",
+    "cipheur_chils/certificates.py": "75a0a40ed13b526b76c400bfabcb1e9e66195dae79576c1ef5c99e07ae00b6b8",
+    "cipheur_chils/cli.py": "dc64c18607b88437a742d8b6599e543df08709115915caa3d8a185f6a073cc59",
+    "cipheur_chils/dsl.py": "3a07c815838f0d8df1f5e82fd38ae73526a31e866dd747996a46bcf577b2ac3f",
+    "cipheur_chils/graph.py": "e508839dbb871ae2162f572414fc7731fef2bf0951641a60c65b7e46ac1fa719",
+    "cipheur_chils/native.py": "39b31cd2aef1b9d69b9b5b600656e94020337fc71bff1899dbc14a358e7d3f76",
+    "cipheur_chils/oracle.py": "cc631c45c9575ecd3d8db378785e027fdc3aedfff9ce7d854bdf8b4f35d4da28",
+    "cipheur_chils/study.py": "d1784c1ccb392ca26c58c9f61a237b9c44a403b6db20c90cdda3fa04d0d114ca",
+    "native/bridge.c": "0b35b1a779c0f0f8a35bd0fdda6e3797de339c6d0d031d7184ab6e0293bcf6c2",
+    "native/bridge.h": "171b177dca2f8700f9b8f949af88ce4ab94ce7fe078ec0b129a60bc6053fe28a",
+    "third_party/CHILS/LICENSE": "9a3ab6868798da45b3f43fb7b56795dbd21d442f10d9d74295f1ab0a30b97997",
+    "third_party/CHILS/include/chils_internal.h": "9f9632a69552c501daec03300fd4c8f2f87190904a12ec167b6929581baf179e",
+    "third_party/CHILS/include/graph.h": "8e9d38b0c80c68a073440da50759f5770caa36e4467cbdd282ab11cca0bdeba8",
+    "third_party/CHILS/include/local_search.h": "64bf1cec407f3e38f331a4c0f17d773f58e3f14988b93923f9514cadd32dbd0b",
+    "third_party/CHILS/src/chils_internal.c": "3957fe991dfbd0913b74f6608ead3b217cdf7bf61eb329af95a669eb176a9937",
+    "third_party/CHILS/src/graph.c": "4b684cf91ece5690ede3fe1fa80237e8081aef3204001e99f0db10ad11e9db26",
+    "third_party/CHILS/src/local_search.c": "72b9ce55083d5c4f4e5b91ba02a95cad01776b3b047c280eb96e4bca4cc3ac6e"
+  },
+  "native_binary_sha256": "134b238004b3f7ca7fc0ee1b424c9a6826139b86656156e8adc4ecc0acd68736",
+  "cc_run_symbol_present": true,
+  "optimizer_calls": 0,
+  "model_calls": 0
+}

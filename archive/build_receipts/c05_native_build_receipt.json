@@ -1,0 +1,61 @@
+{
+  "algorithm": "CIPHEUR-LLM-v05",
+  "kernel": "unchanged CHILS BASELINE ILS",
+  "chils_run_linked": false,
+  "commands": [
+    [
+      "gcc",
+      "-std=gnu17",
+      "-O3",
+      "-DNDEBUG",
+      "-fPIC",
+      "-fopenmp",
+      "-I",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/third_party/CHILS/include",
+      "-c",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/third_party/CHILS/src/graph.c",
+      "-o",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/build/graph_cex5.o"
+    ],
+    [
+      "gcc",
+      "-std=gnu17",
+      "-O3",
+      "-DNDEBUG",
+      "-fPIC",
+      "-fopenmp",
+      "-I",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/third_party/CHILS/include",
+      "-c",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/third_party/CHILS/src/local_search.c",
+      "-o",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/build/local_search_cex5.o"
+    ],
+    [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-Wall",
+      "-Wextra",
+      "-fPIC",
+      "-fopenmp",
+      "-shared",
+      "-I",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/third_party/CHILS/include",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/native_v05/backend.cpp",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/build/graph_cex5.o",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/build/local_search_cex5.o",
+      "-o",
+      "/root/autodl-tmp/cipheur_v050_au_l002_20261007/source/cipheur_v05_release/build/libcex5.so"
+    ]
+  ],
+  "compiler": "g++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0",
+  "sources": {
+    "native_v05/backend.cpp": "945828403762ccdd40b58a6ff71189f465d4f440ba8b2dd6eba432c083fe3562",
+    "native_v04/backend.cpp": "a4167c238363f80d306b9db7d26d3fc2d248cb9c3de3fc229655d8d8e7ebe072",
+    "third_party/CHILS/src/graph.c": "4b684cf91ece5690ede3fe1fa80237e8081aef3204001e99f0db10ad11e9db26",
+    "third_party/CHILS/src/local_search.c": "72b9ce55083d5c4f4e5b91ba02a95cad01776b3b047c280eb96e4bca4cc3ac6e"
+  },
+  "binary_sha256": "83f7114e04b2e92a302573bd579541efae62d59114cef080a372f30bf01faf4c"
+}

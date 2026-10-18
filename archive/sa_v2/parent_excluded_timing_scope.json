@@ -1,0 +1,22 @@
+{
+  "schema": "plain_sa_excluded_timing_scope_v1",
+  "excluded_at_utc": "2026-10-08T23:51:29.916826+00:00",
+  "reason": "Frozen NPZ-to-DIMACS conversion was outside each 900-second clock; superseded by v2 with per-position conversion inside clock",
+  "old_root": "/root/autodl-tmp/cipheur_sa_plain_6workers_900_20261009",
+  "launcher_pid": 29588,
+  "stopped_wrapper_pids": [
+    29589,
+    29590,
+    29591,
+    29592,
+    29593,
+    29594
+  ],
+  "progress_sha256_before_stop": "a1f961433e96983c675713e5f306409184b21e15673e94db63eec85e515e6979",
+  "launched_before_stop": 6,
+  "finished_before_stop": 0,
+  "result_files_before_stop": [],
+  "result_files_after_stop": [],
+  "reuse_in_v2": 0,
+  "use_in_primary_comparison": false
+}

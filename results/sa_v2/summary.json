@@ -1,0 +1,77 @@
+{
+  "status": "archival_exploration_only_not_accepted_baseline",
+  "physical_source": "CP-SCALE-AU-L002",
+  "physical_source_count": 1,
+  "constraint_views": 8,
+  "seeds_per_view": 5,
+  "solver_runs_launched": 0,
+  "mean_sa_contact_seconds_exact": "1146909.05011125",
+  "paired_comparisons": [
+    {
+      "control": "codex",
+      "positions": 40,
+      "sa_mean_seconds": "1146909.05011125",
+      "control_mean_seconds": "1138760.36872255",
+      "sa_minus_control_seconds": "8148.68138870",
+      "relative_gain_percent": "0.715574726036620798259322300",
+      "sa_wins": 40
+    },
+    {
+      "control": "knn",
+      "positions": 40,
+      "sa_mean_seconds": "1146909.05011125",
+      "control_mean_seconds": "1138451.911341275",
+      "sa_minus_control_seconds": "8457.138769975",
+      "relative_gain_percent": "0.742863065688138150314265400",
+      "sa_wins": 40
+    },
+    {
+      "control": "linucb",
+      "positions": 40,
+      "sa_mean_seconds": "1146909.05011125",
+      "control_mean_seconds": "1138417.6763745",
+      "sa_minus_control_seconds": "8491.37373675",
+      "relative_gain_percent": "0.745892646694694508426481000",
+      "sa_wins": 40
+    },
+    {
+      "control": "chils_p4_custom",
+      "positions": 40,
+      "sa_mean_seconds": "1146909.05011125",
+      "control_mean_seconds": "1134942.785685025",
+      "sa_minus_control_seconds": "11966.264426225",
+      "relative_gain_percent": "1.054349574018609390127011600",
+      "sa_wins": 40
+    }
+  ],
+  "mean_sa_wall_seconds": 898.5704082138836,
+  "mean_sa_cpu_seconds": 898.1151336878501,
+  "mean_sa_proposals": 5360114759.025,
+  "first_exceeds_paired_c05_terminal_seconds": {
+    "min": 586.267796,
+    "median": 616.1598635,
+    "max": 682.516886
+  },
+  "all_views_min_sa_exceeds_max_c05": true,
+  "all_views_min_sa_exceeds_max_chils": true,
+  "interpretation_limits": [
+    "Eight constraint variants share contacts and weights; no independent-source significance claim.",
+    "Same-seed pairing indexes run positions and does not match the two algorithms' random streams.",
+    "Wall scopes and host partitions differ; progress uses each recorded outer clock.",
+    "The temperature schedule spans the whole budget; a 360-second checkpoint of a 900-second run is not a completed 360-second SA run.",
+    "AAP source gate is a code-level hypothesis, not a measured cause of the observed gain; smaller CHILS D-core graphs may enable AAP.",
+    "This analysis script reuses historical control audits; a separate SA final-certificate re-audit is supplied in certificate_reaudit.json."
+  ],
+  "upstream": {
+    "commit": "2ac87a0aa93904e0c8e9dc8e2193ec16718be7fb",
+    "blob_sha256": {
+      "experiments/900s-20261009/results/positions.csv": "ca80af9ee40a6c99ff35a035776183a687e3a2a0a73dede28cb0e4690c6ca1d1",
+      "experiments/900s-20261009/controls/results/positions.csv": "fd5cfbed3c7441e9cce11fdea28c09245cfef1caaf9a1ec56e05db8aff9874db"
+    }
+  },
+  "source_sha256": {
+    "archive\\sa_v2\\preregistration.json": "53a9d3c9392d0982da303c9b7dc6e2dc20956155d77a23100dab4c43c1634609",
+    "archive\\sa_v2\\independent_audit.json": "2f074e09daf4823ea7d6c86e51eaee17884ff7433928369ef92d1e28ba154f7d",
+    "archive\\sa_v2\\plain_sa.cpp": "2b71fb2fbbf87ce28eaa0cdaab5f51aea984d92768c457ade710b0ef129d1a05"
+  }
+}
